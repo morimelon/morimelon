@@ -29,9 +29,9 @@
 
 hey, i'm **Tatsumi** 👋 (aka x-mori)
 
-Your average internet user, building **cozy digital spaces** with pixel dust, quiet dashboards, and a suspicious amount of midnight energy.
+your average internet user building **cozy digital spaces** with pixel dust and quiet dashboards and a suspicious amount of midnight energy
 
-I mostly make things I want to use myself: a **Discord bot** for communities, a **VS Code** focus tracker, a **Chrome** audio extension, a **desktop stats tracker** for Strinova, and far too many pixel-art dashboards.
+i mostly make things i want to use myself like a **discord bot** for communities and a **vs code** focus tracker and a **chrome** audio extension and a **desktop stats tracker** for strinova and way too many pixel art dashboards
 
 > [!TIP]
 > **barista's recommendation:** try [**Melancholy**](https://melancholy.fujiverse.dev/) in your Discord server: profiles, leveling, a server garden, giveaways, music stats and birthdays 🌱
