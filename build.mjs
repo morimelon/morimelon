@@ -8,8 +8,8 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const CONFIG = {
-  name: 'TATSUMI',
-  username: 'x-mori',
+  name: 'FUJIMORI',
+  username: 'morimelon',
   // chalkboard in the header
   boardTitle: 'NOW SERVING',
   specials: ['MELANCHOLY LATTE', 'CELESTIA COLD BREW', 'PIXELWEATHER MOCHA', 'TUNESHIFT ESPRESSO'],
@@ -18,7 +18,7 @@ const CONFIG = {
   // the order receipt (your bio) — keep values short (~14 chars)
   orderNo: 'ORDER #0909',
   order: [
-    ['NAME', 'TATSUMI'],
+    ['NAME', 'FUJIMORI'],
     ['CLASS', 'NIGHT OWL'],
     ['ALIGN', 'CHAOTIC COZY'],
     ['BREWING', 'MELANCHOLY BOT'],
