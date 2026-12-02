@@ -114,5 +114,7 @@ flowchart LR
 | 💬 | [**Discord**](https://discord.gg/ZRpFsnpCr6) | come hang out |
 | 🐦 | [**X / Twitter**](https://twitter.com/fujiblazing) | random thoughts |
 | 📺 | [**YouTube**](https://www.youtube.com/@fujiblazing) | videos |
+| 📸 | [**Instagram**](https://instagram.com/fujiblaze_) | pictures |
+| 📚 | [**MyAnimeList**](https://myanimelist.net/profile/fujiblaze) | what I'm watching |
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Come back for a refill." />
